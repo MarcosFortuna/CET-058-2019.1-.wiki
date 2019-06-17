@@ -20,6 +20,7 @@
 <h2> Tipos de dados no c:
 
 Tipo de dado     |Significado             |
+                 |                        |
 char             |caractere               |
 shor int         |inteiro curto           |
 int              |inteiro                 |
