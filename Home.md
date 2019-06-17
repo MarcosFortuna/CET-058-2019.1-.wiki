@@ -19,17 +19,17 @@
 <p>
 <h2> Tipos de dados no c:
 
-Tipo de dado     |Significado             |
-:----------------|:-----------------------|
-char             |caractere               |
-shor int         |inteiro curto           |
-int              |inteiro                 |
-unsigned int     |inteiro sem sinal       |
-long int         |inteiro longo           |
-unsigned long int|inteiro longo sem sinal |
-float            |flutuante               |
-double           |flutuante duplos        |
-long double      |flutuante duplo longo   |
+Tipo de dado     |Significado             
+:----------------|:-----------------------
+char             |caractere               
+shor int         |inteiro curto           
+int              |inteiro                 
+unsigned int     |inteiro sem sinal       
+long int         |inteiro longo           
+unsigned long int|inteiro longo sem sinal 
+float            |flutuante               
+double           |flutuante duplos        
+long double      |flutuante duplo longo   
 
 <h2>Como declarar uma variável:
 
