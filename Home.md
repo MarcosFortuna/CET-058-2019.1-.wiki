@@ -84,6 +84,7 @@ Operador|Significado
 |"<<"    |Deslocamento a esquerda|
 
 <h1>Referências:
+
 <a href="https://pt.wikibooks.org/wiki/Programar_em_C/Operadores">WikiLivros-Programar em C/Operadores<\a>
 
 
