@@ -10,16 +10,16 @@
      <p>
 
 <h1>Definições da Linguagem:
-<h2>Hello world em c:
+<h1>Hello world em c:
 <p>
-<pre>int main(void){
+<pre>int main(void){<\pre>
      <code>printf("hello world!");
      return 0;
 <\code>}
-<p>
+<\p>
 <h1> Tipos de dados no c:
 
-|Tipo de dado      | Significado             
+|Tipo de dado      | Significado            | 
 |:---------------- | :----------------------|
 |char              | caractere              | 
 |shor int          | inteiro curto          |   
@@ -82,9 +82,52 @@ Operador|Significado
 |~       |Not   |
 |">>"    |Deslocamento a direita|
 |"<<"    |Deslocamento a esquerda|
+## operador Ternário:
+<p> Sintaxe: (Condição? True_value: false_value);</p>
+
+<p> 
+<code>int main()
+{
+   int x=1, y ;
+   y = ( x ==1 ? 2 : 0 ) ;
+   printf("x value is %d\n", x);
+   printf("y value is %d", y);<\code>
+}
+</p>
+
+## Operadores de incremento e decremento:
+
+<p>
+Operadores de incremento são usados para aumentar o valor da variável em um<br />
+e operadores de decremento são usados para diminuir o valor da variável em um<br />
+em programas em c.<br \>
+</p>
+-Exemplo:
+Operador de incremento: ++ i; i ++; ,
+Operador de decremento: - - i; Eu - - ;
+
+
+## Operadores especiais:
+
+|Operadores|Descrição                 |
+|:--------:|:-------------------------|
+|&         |obtém endereço da variável|
+|*         |ponteiro para uma variável|
+|sizeof()  | tamanho da variável      |
+# Controle Condicional:
+<p> O grupo de instruções é executado quando a condição é verdadeira.</p>
+|Declaração |Sintaxe                      |
+|:---------:|:----------------------------|
+|if         |if (condição) {declarações; }|
+|if else    |if (condição) {declarações; }|
+|           |else{Statement3; Statement4;}|
+|if aninhado|if (condição) {declarações; }|
+|           |elseif(condição){Statement3; |
+|           |Statement4;}                 |
+
 
 <h1>Referências:
-
+<a href="https://fresh2refresh.com/c-programming/">Fresh 2 Refresh/ c programming
 <a href="https://pt.wikibooks.org/wiki/Programar_em_C/Operadores">WikiLivros-Programar em C/Operadores
 
 
