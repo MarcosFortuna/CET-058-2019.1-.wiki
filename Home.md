@@ -11,7 +11,7 @@
 
 <h1>Definições da Linguagem:
 <h1>Hello world em c:
-<br />
+<p> Exemplo:</p>
 
 ```cpp
 int main(void){<\pre>
@@ -21,12 +21,12 @@ int main(void){<\pre>
 
 <h1> Tipos de dados no c:
 
-|Tipo de dado      | Significado            | 
+|Tipo de dado      | Significado            |
 |:---------------- | :----------------------|
 |char              | caractere              | 
-|shor int          | inteiro curto          |   
-|int               | inteiro                |   
-|unsigned int      | inteiro sem sinal      |   
+|shor int          | inteiro curto          |  
+|int               | inteiro                | 
+|unsigned int      | inteiro sem sinal      |  
 |long int          | inteiro longo          |  
 |unsigned long int | inteiro longo sem sinal| 
 |float             | flutuante              | 
@@ -34,9 +34,9 @@ int main(void){<\pre>
 |long double       | flutuante duplo longo  | 
 
 <h1>Como declarar uma variável:
-
+<p>Sintaxe:tipo nome (inicializar opcional);</p>
 ```cpp
-  int variavel=10;
+  int variavel;
   char caractere = 'a' ou "a";
   float real = 0.01;
   double real = 1512130.123123;
@@ -132,9 +132,128 @@ int main(){
 ```
 <p> O grupo de instruções é executado quando a condição é verdadeira.<br /> Caso seja falso ele parte para os outros blocos de instrução.</p>
 
-#Loop condicional:
+# Laço condicional:
+<p>As instruções de controle de loop em C são usadas para executar operações de loo<br />p até que a condição especificada seja verdadeira. O controle sai das instruções de loop <br />quando a condição se torna falsa.<br />Existem 3 tipos de instruções de laço em c, são elas:</p>
+## 1. for
+
+```cpp
+   for(i = 0; i < 10; i++){
+        \\instruções
+   }
+```
+## 2. while
+
+```cpp
+   i=0;
+   while(i < 10){
+        \\instruções
+        i++;
+   }
+```
+## 3.do  while
+
+```cpp
+   i = 0;
+   do{
+   // intruções
+   i++;
+   }while(i<10);
+```
+# Controle de caso:
+
+<p>As instruções usadas para executar apenas um bloco específico de instruções em uma série<br /> de blocos são chamadas de instruções de controle de caso.<br />
+
+Existem 4 tipos de instruções de controle de caso na linguagem C. Eles são:<br />
+</p>
+
+## 1.switch e break:
+
+  <p> switch case é usado para executar apenas instruções de caso específicas com base na expressão do switch<br />
+      break é usado para terminar instruções de laço e suas instruções subsequentes   
+</p>
+
+  ```cpp
+      switch(value)
+   {
+     case 1:
+     //intruções
+     break;
+ 
+     case 2:
+     //intruções
+     break;
+ 
+     case 3:
+     //intruções
+     break;
+ 
+     case 4:
+     //intruções
+     break;
+ 
+     default :
+     //intruções;
+   }
+  ```
+## 2.continue:
+<p>
+     É utilizada para continuar as instruções de um laço condicional.Logo as instruções da iteração atual depois 
+     do<br/>continue são ignoradas e a iteração recomeça novamente.
+</p>
+
+```cpp
+
+ for(i=0;i<10;i++)
+   {
+     if(i==5 || i==6)
+     {
+       // instruções
+       continue;
+     }
+     // instruções
+ ```
+
+ ## 3.goto:
+<p>
+     As instruções goto são usadas para transferir o fluxo normal de um programa para o rótulo especificado no programa.
+</p>
+
+ ```cpp
+int main(){
+   int i;
+   for(i=0;i<10;i++)
+     {
+   if(i==5)
+   {
+     //instruções
+     goto Capivara;
+   }
+  //instruções
+}
+ 
+Capivara : //instruções
+}
+ ```
+# Tipos de qualificação no c:
+<p>Existem 2 tipos de qualificadores disponíveis em C:</p>
+   
+## 1.const: 
+
+<p>são como as variáveis normais porém não podem ter seu valor modificado.</p>
 
 
+ ```cpp
+   const int valor = 360;
+ ```
+
+## 2.volatile:
+
+<p> Quando uma variável é volátil o programa pode ou não alterar o valor dela, mas esse valor é variavel<br /> e pode ser alterado sem qualquer atribuição feita pelo programa  
+</p>
+
+ ```cpp
+  volatile int relogio;
+ ```
 <h1>Referências:
 <p>
 <a href="https://fresh2refresh.com/c-programming/">Fresh 2 Refresh/ c programming <br />
