@@ -181,6 +181,7 @@ int main(){
 
 ## Laço condicional:
 <p>As instruções de controle de loop em C são usadas para executar operações de loo<br />p até que a condição especificada seja verdadeira. O controle sai das instruções de loop <br />quando a condição se torna falsa.<br />Existem 3 tipos de instruções de laço em c, são elas:</p>
+
 ### 1. for
 
 ```cpp
