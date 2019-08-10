@@ -2,15 +2,61 @@
  <p>Projeto realizado por Marcos Vinícius Fortuna Figueiredo e Gabriel Figueiredo Goes para disciplina de compiladores<br \> CET-058 do curso de ciências da computação ministrado pelo professor Mathias Brito.
 <p>
 
+# Compilador:
+
+<p>Um <a href="http://www.dca.fee.unicamp.br/~eleri/ea876/04/cap3.pdf">compilador</a> é um programa de sistema que traduz um programa descrito em
+uma linguagem de alto nível para um programa equivalente em código de máquina
+para um processador. Em geral, um compilador não produz diretamente o código de
+máquina mas sim um programa em linguagem simbólica (assembly) semanticamente
+equivalente ao programa em linguagem de alto nível. O programa em linguagem
+simbólica é então traduzido para o programa em linguagem de máquina através de
+montadores.</p>
+
+# Ferramentas utilizadas:
+
+<p> O projeto foi feito utilizando o sistema operacional Linux Ubuntu  versão 18.4. Para a realização do projeto é necessário a criação de analisadores léxicos, sintáticos e semânticos, para realização deste processo vamos utilizar ferramentas para auxiliar este processo, que serão explicados abaixo: </p>
+
+
+## Flex/Lex:
+<p><a href="https://en.wikipedia.org/wiki/Flex_(lexical_analyser_generator)">Flex</a> (fast lexical analyzer generator) é uma alternativa de software livre e de código aberto à lex. É um programa de computador que gera analisadores léxicos (também conhecidos como "scanners" ou "lexers"). É freqüentemente usado como a implementação de lex juntamente com o gerador de analisador Berkeley Yacc em sistemas operacionais derivados de BSD ou junto com o GNU Bison  em portas *BSD  e em distribuições Linux.</p>
+
+### Instalação:
+    
+<p>Para a instalação no Ubuntu se faz necessário realizar os seguintes passos:</p>
+ 
+<ol>
+  <li> Abra o terminal do Ubuntu.</li>
+  <li>Execute as seguintes instruções:</li>
+  <li>sudo apt-get update</li>
+  <li>sudo apt-get install flex</li>
+</ol>
+
+## GNU Bison:
+<p><a href="https://en.wikipedia.org/wiki/GNU_Bison">Bison</a> é um gerador de analisador que faz parte do Projeto GNU. Bison lê uma especificação de uma linguagem livre de contexto, avisa sobre quaisquer ambiguidades de análise e gera um analisador (em C , C ++ ou Java ) que lê sequências de tokens e decide se a seqüência está de acordo com a sintaxe especificada pela gramática. Os analisadores gerados são portáveis: eles não requerem nenhum compilador específico. Bison por padrão gera analisadores LALR (1), mas também pode gerar analisadores LR , IELR (1) e GLR canônicos.</p>
+
+### Instalação:
+<p>Para a instalação no Ubuntu se faz necessário realizar os seguintes passos:</p>
+ 
+<ol>
+  <li> Abra o terminal do Ubuntu.</li>
+  <li>Execute as seguintes instruções:</li>
+  <li>sudo apt-get update</li>
+  <li>sudo apt-get install bison</li>
+</ol>
 <h1>Linguagem escolhida:
      <p> 
            A linguagem escolhida para a realização do compilador será a linguagem de programação c,
        devido <br \>a um melhor conhecimento dos desenvolvedores do projeto com esta linguagem, 
        e pelo fato da<br \> linguagem ser bem definida e utilizada ao longo dos anos.
-     <p>
+     </p>
+    
+## C:
+
+<p><a href="https://pt.wikipedia.org/wiki/C_(linguagem_de_programa%C3%A7%C3%A3o)">C</a> é uma linguagem de programação compilada de propósito geral, estruturada, imperativa, procedural, padronizada por Organização Internacional para Padronização (ISO), criada em 1972 por Dennis Ritchie na empresa AT&T Bell Labs para desenvolvimento do sistema operacional Unix </p>
+
 
 <h1>Definições da Linguagem:
-<h1>Hello world em c:
+<h2>Hello world em c:
 <p> Exemplo:</p>
 
 ```cpp
@@ -19,7 +65,7 @@ int main(void){<\pre>
     return 0;
 ```
 
-<h1> Tipos de dados no c:
+<h2> Tipos de dados no c:
 
 |Tipo de dado      | Significado            |
 |:---------------- | :----------------------|
@@ -33,7 +79,7 @@ int main(void){<\pre>
 |double            | flutuante duplos       | 
 |long double       | flutuante duplo longo  | 
 
-<h1>Como declarar uma variável:
+<h2>Como declarar uma variável:
 <p>Sintaxe:tipo nome (inicializar opcional);</p>
 ```cpp
   int variavel;
@@ -42,8 +88,8 @@ int main(void){<\pre>
   double real = 1512130.123123;
   int *ponteiro = &variavel;
 ```
-<h1>Operadores:
-<h2>Aritméticos:
+<h2>Operadores:
+<h3>Aritméticos:
 
    |Operador  |Finalidade   |Exemplo|
    |:--------:|:------------|:-----:|
@@ -55,7 +101,7 @@ int main(void){<\pre>
    
 >[!NOTE]
 >Lembrando que o operador de resto da divisão só é valido para números inteiros
-<h2>Relacionais:
+<h3>Relacionais:
 
 Operador|Significado
 |:------:|:-------------|
@@ -66,7 +112,7 @@ Operador|Significado
 |"=="    |Igual a       |
 |"!="    |Diferente de  |
 
-<h2>Lógicos:
+<h3>Lógicos:
 
 |Operador|Nome|
 |:------:|:---|
@@ -74,7 +120,7 @@ Operador|Significado
 | \|\|   |Or  |
 |!       |Not |
 
-<h2>Lógicos Bit a Bit:
+<h3>Lógicos Bit a Bit:
    
 |Operador|Função|
 |:------:|:-----|
@@ -84,7 +130,8 @@ Operador|Significado
 |~       |Not   |
 |">>"    |Deslocamento a direita|
 |"<<"    |Deslocamento a esquerda|
-## operador Ternário:
+
+### operador Ternário:
 <p> Sintaxe: (Condição? True_value: false_value);</p>
 
 ```cpp
@@ -97,7 +144,7 @@ int main()
 }
 ```
 
-## Operadores de incremento e decremento:
+### Operadores de incremento e decremento:
 
 <p>
 Operadores de incremento são usados para aumentar o valor da variável em um<br />
@@ -109,14 +156,14 @@ Operador de incremento: ++ i; i ++; ,
 Operador de decremento: - - i; Eu - - ;
 
 
-## Operadores especiais:
+### Operadores especiais:
 
 |Operadores|Descrição                 |
 |:--------:|:-------------------------|
 |&         |obtém endereço da variável|
 |*         |ponteiro para uma variável|
 |sizeof()  | tamanho da variável      |
-# Controle Condicional:
+## Controle Condicional:
 ```cpp
 int main(){
    if(condicao){
@@ -132,16 +179,16 @@ int main(){
 ```
 <p> O grupo de instruções é executado quando a condição é verdadeira.<br /> Caso seja falso ele parte para os outros blocos de instrução.</p>
 
-# Laço condicional:
+## Laço condicional:
 <p>As instruções de controle de loop em C são usadas para executar operações de loo<br />p até que a condição especificada seja verdadeira. O controle sai das instruções de loop <br />quando a condição se torna falsa.<br />Existem 3 tipos de instruções de laço em c, são elas:</p>
-## 1. for
+### 1. for
 
 ```cpp
    for(i = 0; i < 10; i++){
         \\instruções
    }
 ```
-## 2. while
+### 2. while
 
 ```cpp
    i=0;
@@ -150,7 +197,7 @@ int main(){
         i++;
    }
 ```
-## 3.do  while
+### 3.do  while
 
 ```cpp
    i = 0;
@@ -159,14 +206,14 @@ int main(){
    i++;
    }while(i<10);
 ```
-# Controle de caso:
+## Controle de caso:
 
 <p>As instruções usadas para executar apenas um bloco específico de instruções em uma série<br /> de blocos são chamadas de instruções de controle de caso.<br />
 
 Existem 4 tipos de instruções de controle de caso na linguagem C. Eles são:<br />
 </p>
 
-## 1.switch e break:
+### 1.switch e break:
 
   <p> switch case é usado para executar apenas instruções de caso específicas com base na expressão do switch<br />
       break é usado para terminar instruções de laço e suas instruções subsequentes   
@@ -195,7 +242,7 @@ Existem 4 tipos de instruções de controle de caso na linguagem C. Eles são:<b
      //intruções;
    }
   ```
-## 2.continue:
+### 2.continue:
 <p>
      É utilizada para continuar as instruções de um laço condicional.Logo as instruções da iteração atual depois 
      do<br/>continue são ignoradas e a iteração recomeça novamente.
@@ -213,7 +260,7 @@ Existem 4 tipos de instruções de controle de caso na linguagem C. Eles são:<b
      // instruções
  ```
 
- ## 3.goto:
+ ### 3.goto:
 <p>
      As instruções goto são usadas para transferir o fluxo normal de um programa para o rótulo especificado no programa.
 </p>
@@ -234,10 +281,10 @@ int main(){
 Capivara : //instruções
 }
  ```
-# Tipos de qualificação no c:
+## Tipos de qualificação no c:
 <p>Existem 2 tipos de qualificadores disponíveis em C:</p>
    
-## 1.const: 
+### 1.const: 
 
 <p>são como as variáveis normais porém não podem ter seu valor modificado.</p>
 
@@ -246,7 +293,7 @@ Capivara : //instruções
    const int valor = 360;
  ```
 
-## 2.volatile:
+### 2.volatile:
 
 <p> Quando uma variável é volátil o programa pode ou não alterar o valor dela, mas esse valor é variavel<br /> e pode ser alterado sem qualquer atribuição feita pelo programa  
 </p>
@@ -254,10 +301,56 @@ Capivara : //instruções
  ```cpp
   volatile int relogio;
  ```
+## Strings:
+  
+<ul>
+  <li>C Strings são nada mais que array de caracteres terminados com caractere nulo ('\ 0').</li>
+  <li>Este caractere nulo indica o final da string.</li>
+  <li>As cadeias são sempre colocadas entre aspas duplas. Visto que o caractere é colocado entre aspas simples em C.</li>
+</ul>
+
+```cpp
+int main ()
+{
+   char string[20] = "fresh2refresh.com"; \\declaração da string
+ 
+   printf("The string is : %s \n", string );
+   return 0;
+}
+```
+
+## Função:
+<ul>
+<li>Declaração de função ou protótipo - Informa ao compilador sobre o nome da função, os parâmetros da função e o tipo de dados do valor de retorno.</li>
+<li>Chamada de função - Chama a função real</li>
+<li>Definição de função - contém todas as instruções a serem executadas.</li>
+</ul>
+
+```cpp
+//declaração da função
+float square ( float x );                               
+// inicio da função principal
+int main( )               
+{
+    float m, n ;
+    printf ( "\nEnter some number for finding square \n");
+    scanf ( "%f", &m ) ;
+    //chamada da função
+    n = square ( m ) ;                      
+    printf ( "\nSquare of the given number %f is %f",m,n );
+}
+ 
+float square ( float x )   // Definição da função
+    float p ;
+    p = x * x ;
+    return ( p ) ;
+}
+```
+
 <h1>Referências:
 <p>
-<a href="https://fresh2refresh.com/c-programming/">Fresh 2 Refresh/ c programming <br />
-<a href="https://pt.wikibooks.org/wiki/Programar_em_C/Operadores">WikiLivros-Programar em C/Operadores
+<a href="https://fresh2refresh.com/c-programming/">Fresh 2 Refresh/ c programming</a> <br />
+<a href="https://pt.wikibooks.org/wiki/Programar_em_C/Operadores">WikiLivros-Programar em C/Operadores</a>
 </p>
 
 
