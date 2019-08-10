@@ -1,5 +1,6 @@
 <h1>Projeto da disciplina CET-058-2019.1:
- <p>Projeto realizado por Marcos Vinícius Fortuna Figueiredo e Gabriel Figueiredo Goes para disciplina de compiladores<br \> CET-058 do curso de ciências da computação ministrado pelo professor Mathias Brito.
+ <p>Projeto realizado por Marcos Vinícius Fortuna Figueiredo e Gabriel Figueiredo Goes para disciplina de compiladores
+ CET-058 do curso de ciências da computação ministrado pelo professor Mathias Brito.
 <p>
 
 # Compilador:
