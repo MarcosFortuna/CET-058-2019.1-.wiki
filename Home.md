@@ -2,8 +2,9 @@
  <p>Projeto realizado por Marcos Vinícius Fortuna Figueiredo e Gabriel Figueiredo Goes para disciplina de compiladores
  CET-058 do curso de ciências da computação ministrado pelo professor Mathias Brito.
 <p>
+# Conceitos
 
-# Compilador:
+## Compilador:
 
 <p>Um <a href="http://www.dca.fee.unicamp.br/~eleri/ea876/04/cap3.pdf">compilador</a> é um programa de sistema que traduz um programa descrito em
 uma linguagem de alto nível para um programa equivalente em código de máquina
@@ -13,6 +14,20 @@ equivalente ao programa em linguagem de alto nível. O programa em linguagem
 simbólica é então traduzido para o programa em linguagem de máquina através de
 montadores.</p>
 
+## Análise Léxica:
+<p><a href="https://pt.wikibooks.org/wiki/Constru%C3%A7%C3%A3o_de_compiladores/An%C3%A1lise_l%C3%A9xica">Análise léxica</a> é o processo de analisar a entrada de linhas de caracteres (tal como o código-fonte de um programa de computador) e produzir uma sequência de símbolos chamado "símbolos léxicos" (lexical tokens), ou somente "símbolos" (tokens), que podem ser manipulados mais facilmente por um parser (leitor de saída). O componente do compilador responsável pela execução desse processo é conhecido como Analisador léxico.
+
+O analisador léxico, ou scanner como também é chamado, faz a varredura do programa fonte caractere por caractere e, traduz em uma sequência de símbolos léxicos ou tokens. É nessa fase que são reconhecidas as palavras reservadas, constantes, identificadores e outras palavras que pertencem a linguagem de programação. O analisador léxico executas outras tarefas como por exemplo o tratamento de espaços, eliminação de comentários, contagem do número de linhas que o programa possui e etc.</p>
+
+## Análise sintática:
+<p>Um <a href="https://pt.wikipedia.org/wiki/Analisador_sint%C3%A1tico_LR">analisador sintático</a> LR (também chamado parser LR) é um algoritmo de análise sintática para gramáticas livres de contexto. Ele lê a entrada de texto da esquerda para a direita e produz uma derivação mais à direita . Outro termo usado é analisador sintático LR(x), no qual x refere-se à quantidade de símbolos posteriores ao símbolo atual (ainda não consumidos da entrada) que são usados para tomar decisões na análise. Geralmente esse valor é 1, sendo omitido. Uma gramática livre de contexto é chamada LR(x) se existe uma analisador sintático LR(x) para ela.
+
+Um analisador sintático LR é dito um analisador sintático de ascendente (bottom-up) pois ele tenta deduzir as produções da gramática a partir dos nós folha da árvore. Várias linguagens de programação são descritas por uma gramática LR(1), ou pelo menos parecida, e por isso os analisadores sintáticos LR são geralmente usados por compiladores para realizar a análise sintática do código fonte. </p>
+
+## Análise semântica:
+<p>A <a href="https://pt.wikipedia.org/wiki/An%C3%A1lise_sem%C3%A2ntica">análise semântica</a> trata a entrada sintática e transforma-a numa representação mais simples e mais adaptada a geração de código. Esta camada do compilador fica igualmente encarregada de analisar a utilização dos identificadores e de ligar cada uma delas a sua declaração. Nesta situação verificar-se se o programa respeita as regras de visibilidade e de porte dos identificadores. Além disso, é também esperado que no processo da compilação verifique se cada expressão definida tem um tipo adequado conforme as regras próprias da linguagem.
+
+O objetivo da análise semântica é trabalhar nesse nível de inter-relacionamento entre partes distintas do programa. As tarefas básicas desempenhadas durante a análise semântica incluem a verificação de tipos, a verificação do fluxo de controle e a verificação da unicidade da declaração de variáveis. Dependendo da linguagem de programação, outros tipos de verificações podem ser necessários.</p>
 # Ferramentas utilizadas:
 
 <p> O projeto foi feito utilizando o sistema operacional Linux Ubuntu  versão 18.4. Para a realização do projeto é necessário a criação de analisadores léxicos, sintáticos e semânticos, para realização deste processo vamos utilizar ferramentas para auxiliar este processo, que serão explicados abaixo: </p>
